@@ -136,7 +136,7 @@ public:
 int main()
 {
 
-    LinkedList *myLinkedList = new LinkedList(4);
+    LinkedList *myLinkedList = new LinkedList(69696);
     /*
     myLinkedList->getHead();
     myLinkedList->getTail();
@@ -153,7 +153,7 @@ int main()
 
     // myLinkedList->delLast();
     // myLinkedList -> prepend(69);
-    // myLinkedList->printList();
+    myLinkedList->printList();
     //cout << myLinkedList->get(4)->value << endl;
     //cout<< myLinkedList -> set(4,67)-> value << endl;
 }
