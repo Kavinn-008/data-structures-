@@ -21,7 +21,7 @@ private:
   Node *top;
   int height;
 
-public:
+public: 
   Stack(int value)
   {
     Node *newNode = new Node(value);
