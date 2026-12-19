@@ -1,19 +1,17 @@
 #include <iostream>
-#include <vector>
-#include <string>
-using namespace std;
+class node{
+    public:
+        void Node(int val){
+            std::cout<<val<<std::endl;
+        }
+};
+int main() {
+    node n;
+    int value = 5;
+    int* hValue = new int(10);
+    n.Node(69);
+    std::cout << value << std::endl;
 
-int main()
-{
-  int i = 0;
-  vector<int> nums = {1, 2, 3, 4, 5, 6};
-  int size = nums.size();
-
-  string str = "abcdefghijklamnopqrstuvwxyz"; // a - 1;
-  char sum = str[(str[8] - 'a')];
-  //int sum = (str[0] - 'z') + 1;
-
-  cout << sum;
-
-  return 0;
+    delete hValue;
+    return 0;
 }
